@@ -1,8 +1,9 @@
 site_name: AI Policy for Students and Institutions
 site_description: A policy for learning with AI instead of outsourcing to it.
 site_author: Theodor Billek, Theo Gramlinger
-# site_url: https://<your-github-username>.github.io/ai-policy-for-students-and-institutions/
-# repo_url: https://github.com/<your-github-username>/ai-policy-for-students-and-institutions
+site_url: https://theodorbillek.github.io/ai-policy-for-students-and-institutions/
+repo_url: https://github.com/TheodorBillek/ai-policy-for-students-and-institutions
+edit_uri: edit/main/docs/
 copyright: CC BY 4.0, Theodor Billek and Theo Gramlinger
 
 theme:
@@ -21,6 +22,18 @@ theme:
     - scheme: slate
       primary: blue
       toggle: { icon: material/brightness-4, name: Light mode }
+
+plugins:
+  - search
+  - to-pdf:
+      enabled_if_env: ENABLE_PDF_EXPORT
+      cover_title: AI Policy for Students and Institutions
+      cover_subtitle: A policy for learning with AI instead of outsourcing to it
+      author: Theodor Billek, Theo Gramlinger
+      toc_title: Table of Contents
+      toc_level: 2
+      ordered_chapter_level: 0
+      output_path: pdf/ai-policy-for-students-and-institutions.pdf
 
 extra_css:
   - stylesheets/extra.css

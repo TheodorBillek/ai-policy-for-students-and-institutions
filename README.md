@@ -10,7 +10,7 @@ Status: prototype, all text is still placeholder.
 ## Working on it locally
 
 ```bash
-pip install "mkdocs<2" mkdocs-material
+pip install -r requirements.txt
 mkdocs serve          # live preview at http://127.0.0.1:8000
 ```
 
