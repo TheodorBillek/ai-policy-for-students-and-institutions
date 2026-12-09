@@ -1,0 +1,51 @@
+site_name: AI Policy for Students and Institutions
+site_description: A policy for learning with AI instead of outsourcing to it.
+site_author: Theodor Billek, Theo Gramlinger
+# site_url: https://<your-github-username>.github.io/ai-policy-for-students-and-institutions/
+# repo_url: https://github.com/<your-github-username>/ai-policy-for-students-and-institutions
+copyright: CC BY 4.0, Theodor Billek and Theo Gramlinger
+
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.footer
+    - navigation.top
+    - toc.follow
+    - search.highlight
+    - content.action.edit
+  palette:
+    - scheme: default
+      primary: blue
+      toggle: { icon: material/brightness-7, name: Dark mode }
+    - scheme: slate
+      primary: blue
+      toggle: { icon: material/brightness-4, name: Light mode }
+
+extra_css:
+  - stylesheets/extra.css
+
+markdown_extensions:
+  - toc: { permalink: true }
+  - tables
+  - attr_list
+  - md_in_html
+  - footnotes
+  - admonition
+
+nav:
+  - Home: index.md
+  - Foreword: foreword.md
+  - 1 Is there even a risk?: 01-risk.md
+  - 2 Should AI be allowed at all?: 02-allow.md
+  - 3 Responsibility and enforcement: 03-responsibility.md
+  - 4 For institutions: 04-institutions.md
+  - 5 For students: 05-students.md
+  - 6 Practical adaptation: 06-practical.md
+  - 7 Trade-offs and limitations: 07-tradeoffs.md
+  - 8 Conclusion: 08-conclusion.md
+  - References: references.md
+  - Appendix:
+      - A Quick checklist: appendix-a-checklist.md
+      - B Glossary: appendix-b-glossary.md
+      - C Use of AI in this document: appendix-c-ai-use.md

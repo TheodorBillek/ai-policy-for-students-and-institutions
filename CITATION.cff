@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use or adapt this policy, please cite it as below."
+title: "AI Policy for Students and Institutions"
+type: report
+authors:
+  - family-names: Billek
+    given-names: Theodor
+  - family-names: Gramlinger
+    given-names: Theo
+version: "0.1.0"
+date-released: "2026-12-09"
+license: CC-BY-4.0
+# repository-code: "https://github.com/theodorbillek/ai-policy-for-students-and-institutions"
